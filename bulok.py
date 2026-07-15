@@ -397,6 +397,14 @@ def run_animation(stdscr):
             time.sleep(0.1)
 
 def main():
+    # Attempt to resize the terminal before starting curses
+    try:
+        sys.stdout.write('\x1b[8;45;120t')
+        sys.stdout.flush()
+        time.sleep(0.2) # Give the terminal a moment to physically resize
+    except:
+        pass
+        
     curses.wrapper(run_animation)
 
 if __name__ == "__main__":
