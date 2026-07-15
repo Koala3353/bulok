@@ -22,18 +22,23 @@ This artwork runs on **Python 3** and is specifically designed for the **macOS T
 
 ## How to Run (Two Ways)
 
-### Method 1: The Exported Version (Easy Mode)
-If you just want to experience the artwork without using the command line:
+### Method 1: The Exported Script (Double-Click)
+If you have Python installed but don't want to use the command line:
 
 1. Locate the file named `run.command` in this folder.
 2. **Double-click** `run.command`.
-3. A terminal window will automatically pop up, resize itself, and start the artwork.
-4. Press `q` or `Q` at any time to exit the program. 
-   *(Note: You can configure macOS Terminal to auto-close the window by going to Terminal > Settings > Profiles > Shell, and changing "When the shell exits" to "Close if the shell exited cleanly".)*
+3. A terminal window will automatically pop up and start the artwork.
 
-> **Troubleshooting:** If macOS blocks it because it was downloaded from the internet, you can `Right-Click` the file and select **Open** to bypass Gatekeeper. If it says you lack permissions, run `chmod +x run.command` in your terminal once.
+### Method 2: The Standalone Executable (No Python Required!)
+I have also packaged this project as a standalone macOS executable. This means it will run on any Mac **even if they do not have Python installed!**
 
-### Method 2: Running from Source (For Developers)
+1. Locate the file named `bulok_app` (it has a black terminal icon).
+2. **Double-click** `bulok_app`.
+3. It will launch a terminal automatically and run the artwork.
+
+> **Troubleshooting:** If macOS blocks either of these files because they were downloaded from the internet, you can **Right-Click** the file and select **Open** to bypass Gatekeeper. If it says you lack permissions, run `chmod +x <filename>` in your terminal once.
+
+### Method 3: Running from Source (For Developers)
 If you prefer running it directly from the source code:
 
 1. Open your terminal app and navigate to the project folder.
