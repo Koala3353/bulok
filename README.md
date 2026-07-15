@@ -38,7 +38,16 @@ I have also packaged this project as a standalone macOS executable. This means i
 
 > **Troubleshooting:** If macOS blocks either of these files because they were downloaded from the internet, you can **Right-Click** the file and select **Open** to bypass Gatekeeper. If it says you lack permissions, run `chmod +x <filename>` in your terminal once.
 
-### Method 3: Running from Source (For Developers)
+### Method 4: Windows Users (Double-Click)
+Windows does not natively support the Python `curses` library out of the box, but this project includes a script that handles it automatically!
+
+1. Locate the file named `run.bat` in this folder.
+2. **Double-click** `run.bat`.
+3. It will briefly install the necessary Windows graphics library (`windows-curses`), resize your command prompt, and run the artwork.
+
+> **Note on Standalone Windows Executables:** Because this was compiled on macOS, the `bulok_app` executable will *only* work on Mac. Generating a standalone `.exe` for Windows would require compiling the code on a physical Windows machine. However, as long as they have Python installed, `run.bat` will work perfectly!
+
+## Running from Source (For Developers)
 If you prefer running it directly from the source code:
 
 1. Open your terminal app and navigate to the project folder.
